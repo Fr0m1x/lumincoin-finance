@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Доходы и расходы — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <a class="sidebar-logo d-flex align-items-center" href="index.html">
+            <img src="images/logo.svg" alt="Lumincoin Finance" width="102" height="34">
+        </a>
+
+        <nav class="sidebar-nav nav flex-column" aria-label="Основное меню">
+            <a class="nav-link" href="index.html">
+                <img src="images/home.svg" alt="" width="16" height="16">
+                Главная
+            </a>
+            <a class="nav-link active" href="operations.html" aria-current="page">
+                <img src="images/operations.svg" alt="" width="16" height="16">
+                Доходы &amp; Расходы
+            </a>
+            <button class="nav-link category-toggle collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#category-menu"
+                    aria-expanded="false" aria-controls="category-menu">
+                Категории
+                <img src="images/chevron.svg" alt="" width="8" height="14">
+            </button>
+            <div class="collapse" id="category-menu">
+                <a class="nav-link category-link" href="income.html">Доходы</a>
+                <a class="nav-link category-link" href="expense.html">Расходы</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom mt-auto">
+            <div class="balance d-flex align-items-center">
+                <span>Баланс:</span>
+                <span class="text-primary">500$</span>
+            </div>
+            <div class="dropup profile">
+                <button class="profile-button d-flex align-items-center" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="images/profile.svg" alt="" width="36" height="36">
+                    <span>Roman Chernov</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="login.html">Выйти</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content content-page flex-grow-1">
+        <h1 class="page-title">Доходы и расходы</h1>
+        <div class="d-flex operation-actions">
+            <a class="btn btn-success" href="operation-create.html">Создать доход</a>
+            <a class="btn btn-danger" href="operation-create-expense.html">Создать расход</a>
+        </div>
+        <div class="period-filter d-flex align-items-center" aria-label="Период операций">
+            <button class="btn btn-secondary" type="button" aria-pressed="true">Сегодня</button>
+            <button class="btn btn-outline-secondary" type="button">Неделя</button>
+            <button class="btn btn-outline-secondary" type="button">Месяц</button>
+            <button class="btn btn-outline-secondary" type="button">Год</button>
+            <button class="btn btn-outline-secondary" type="button">Все</button>
+            <button class="btn btn-outline-secondary" type="button">Интервал</button>
+            <div class="date-range d-flex align-items-center">
+                <span>с</span>
+                <button class="date-placeholder" type="button" disabled aria-label="Дата начала">Дата</button>
+                <span>по</span>
+                <button class="date-placeholder" type="button" disabled aria-label="Дата окончания">Дата</button>
+            </div>
+        </div>
+        <div class="operations-table">
+            <table class="table text-center align-middle">
+                <colgroup><col style="width:12.5%"><col style="width:10.7%"><col style="width:20.3%"><col style="width:7.3%"><col style="width:19.6%"><col style="width:18.7%"><col style="width:10.9%"></colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">№ операции</th>
+                        <th scope="col">Тип</th>
+                        <th scope="col">Категория</th>
+                        <th scope="col">Сумма</th>
+                        <th scope="col">Дата</th>
+                        <th scope="col">Комментарий</th>
+                        <th scope="col"><span class="visually-hidden">Действия</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <th scope="row">1</th>
+                    <td class="text-success">доход</td>
+                    <td>зарплата</td>
+                    <td>500$</td>
+                    <td>11.09.2022</td>
+                    <td></td>
+                    <td>
+                        <div class="table-actions d-flex justify-content-end">
+                            <button type="button" class="icon-button" data-bs-toggle="modal" data-bs-target="#deleteModal" aria-label="Удалить операцию 1"><img src="images/trash.svg" alt="" width="16" height="16"></button>
+                            <a class="icon-button" href="operation-edit.html" aria-label="Редактировать операцию 1"><img src="images/pencil.svg" alt="" width="16" height="16"></a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td class="text-danger">расход</td>
+                    <td>жильё</td>
+                    <td>2 500$</td>
+                    <td>12.09.2022</td>
+                    <td></td>
+                    <td>
+                        <div class="table-actions d-flex justify-content-end">
+                            <button type="button" class="icon-button" data-bs-toggle="modal" data-bs-target="#deleteModal" aria-label="Удалить операцию 2"><img src="images/trash.svg" alt="" width="16" height="16"></button>
+                            <a class="icon-button" href="operation-edit-expense.html" aria-label="Редактировать операцию 2"><img src="images/pencil.svg" alt="" width="16" height="16"></a>
+                        </div>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+<div class="modal fade confirm-modal" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+            <div class="modal-body">
+                <h2 id="deleteModalLabel">Вы действительно хотите удалить операцию?</h2>
+                <div class="d-flex justify-content-center modal-buttons">
+                    <button class="btn btn-success" type="button" data-bs-dismiss="modal">Да, удалить</button>
+                    <button class="btn btn-danger" type="button" data-bs-dismiss="modal">Не удалять</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

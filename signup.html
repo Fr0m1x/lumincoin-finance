@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Создайте аккаунт — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="auth-page signup-page">
+    <div class="auth-box">
+        <a class="auth-logo" href="index.html">
+            <img src="images/auth-logo.svg" alt="Lumincoin Finance" width="176" height="58">
+        </a>
+        <h1>Создайте аккаунт</h1>
+        <form class="auth-form" novalidate>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/person.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="text" name="firstName" placeholder="Имя" aria-label="Имя" pattern="[А-ЯЁ][а-яА-ЯёЁ ]*" required autocomplete="given-name" aria-describedby="firstName-error">
+                <div class="invalid-feedback" id="firstName-error">Введите имя с заглавной русской буквы.</div>
+            </div>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/person.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="text" name="lastName" placeholder="Фамилия" aria-label="Фамилия" pattern="[А-ЯЁ][а-яА-ЯёЁ ]*" required autocomplete="family-name" aria-describedby="lastName-error">
+                <div class="invalid-feedback" id="lastName-error">Введите фамилию с заглавной русской буквы.</div>
+            </div>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/email.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="email" name="email" placeholder="Электронная почта" aria-label="Электронная почта" required autocomplete="email" aria-describedby="email-error">
+                <div class="invalid-feedback" id="email-error">Введите корректную электронную почту.</div>
+            </div>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/lock.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="password" name="password" placeholder="Пароль" aria-label="Пароль" minlength="8" pattern="(?=.*[A-ZА-ЯЁ])(?=.*[0-9]).{8,}" required autocomplete="new-password" aria-describedby="password-error">
+                <div class="invalid-feedback" id="password-error">Минимум 8 символов, одна заглавная буква и одна цифра.</div>
+            </div>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/lock.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="password" name="repeatPassword" placeholder="Подтверждение пароля" aria-label="Подтверждение пароля" required autocomplete="new-password" aria-describedby="repeatPassword-error">
+                <div class="invalid-feedback" id="repeatPassword-error">Пароли должны совпадать.</div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Войти</button>
+        </form>
+        <div class="auth-footer">Уже есть аккаунт? <a href="login.html">Войдите в систему</a></div>
+    </div>
+</main>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

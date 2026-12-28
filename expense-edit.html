@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Редактирование категории расходов — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <a class="sidebar-logo d-flex align-items-center" href="index.html">
+            <img src="images/logo.svg" alt="Lumincoin Finance" width="102" height="34">
+        </a>
+
+        <nav class="sidebar-nav nav flex-column" aria-label="Основное меню">
+            <a class="nav-link" href="index.html">
+                <img src="images/home.svg" alt="" width="16" height="16">
+                Главная
+            </a>
+            <a class="nav-link" href="operations.html">
+                <img src="images/operations.svg" alt="" width="16" height="16">
+                Доходы &amp; Расходы
+            </a>
+            <button class="nav-link category-toggle" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#category-menu"
+                    aria-expanded="true" aria-controls="category-menu">
+                Категории
+                <img src="images/chevron.svg" alt="" width="8" height="14">
+            </button>
+            <div class="collapse show" id="category-menu">
+                <a class="nav-link category-link" href="income.html">Доходы</a>
+                <a class="nav-link category-link active" href="expense.html" aria-current="page">Расходы</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom mt-auto">
+            <div class="balance d-flex align-items-center">
+                <span>Баланс:</span>
+                <span class="text-primary">500$</span>
+            </div>
+            <div class="dropup profile">
+                <button class="profile-button d-flex align-items-center" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="images/profile.svg" alt="" width="36" height="36">
+                    <span>Roman Chernov</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="login.html">Выйти</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content content-page flex-grow-1">
+        <h1 class="page-title">Редактирование категории расходов</h1>
+        <form class="data-form" novalidate>
+            <input class="form-control" type="text" name="title" aria-label="Название категории" value="Жильё" required aria-describedby="title-error">
+            <div class="invalid-feedback" id="title-error">Введите название категории.</div>
+            <div class="d-flex form-actions">
+                <button class="btn btn-success" type="submit">Сохранить</button>
+                <a class="btn btn-danger" href="expense.html">Отмена</a>
+            </div>
+        </form>
+    </main>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

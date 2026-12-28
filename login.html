@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="auth-page login-page">
+    <div class="auth-box">
+        <a class="auth-logo" href="index.html">
+            <img src="images/auth-logo.svg" alt="Lumincoin Finance" width="176" height="58">
+        </a>
+        <h1>Вход</h1>
+        <form class="auth-form" novalidate>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/email.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="email" name="email" placeholder="Электронная почта" aria-label="Электронная почта" required autocomplete="email" aria-describedby="email-error">
+                <div class="invalid-feedback" id="email-error">Введите корректную электронную почту.</div>
+            </div>
+            <div class="input-group has-validation">
+                <span class="input-group-text"><img src="images/lock.svg" alt="" width="16" height="16"></span>
+                <input class="form-control" type="password" name="password" placeholder="Пароль" aria-label="Пароль" required autocomplete="current-password" aria-describedby="password-error">
+                <div class="invalid-feedback" id="password-error">Введите пароль.</div>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="remember">
+                <label class="form-check-label" for="remember">Запомнить меня</label>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Войти</button>
+        </form>
+        <div class="auth-footer">Ещё нет аккаунта? <a href="signup.html">Пройдите регистрацию</a></div>
+    </div>
+</main>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

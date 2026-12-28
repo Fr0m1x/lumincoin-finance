@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Расходы — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <a class="sidebar-logo d-flex align-items-center" href="index.html">
+            <img src="images/logo.svg" alt="Lumincoin Finance" width="102" height="34">
+        </a>
+
+        <nav class="sidebar-nav nav flex-column" aria-label="Основное меню">
+            <a class="nav-link" href="index.html">
+                <img src="images/home.svg" alt="" width="16" height="16">
+                Главная
+            </a>
+            <a class="nav-link" href="operations.html">
+                <img src="images/operations.svg" alt="" width="16" height="16">
+                Доходы &amp; Расходы
+            </a>
+            <button class="nav-link category-toggle" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#category-menu"
+                    aria-expanded="true" aria-controls="category-menu">
+                Категории
+                <img src="images/chevron.svg" alt="" width="8" height="14">
+            </button>
+            <div class="collapse show" id="category-menu">
+                <a class="nav-link category-link" href="income.html">Доходы</a>
+                <a class="nav-link category-link active" href="expense.html" aria-current="page">Расходы</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom mt-auto">
+            <div class="balance d-flex align-items-center">
+                <span>Баланс:</span>
+                <span class="text-primary">500$</span>
+            </div>
+            <div class="dropup profile">
+                <button class="profile-button d-flex align-items-center" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="images/profile.svg" alt="" width="36" height="36">
+                    <span>Roman Chernov</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="login.html">Выйти</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content content-page flex-grow-1">
+        <h1 class="page-title">Расходы</h1>
+        <div class="category-grid">
+            <div class="category-card">
+                <h2>Еда</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Жильё</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Здоровье</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Кафе</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Авто</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Одежда</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Развлечения</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Счета</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <div class="category-card">
+                <h2>Спорт</h2>
+                <div class="d-flex category-actions">
+                    <a class="btn btn-primary" href="expense-edit.html">Редактировать</a>
+                    <button class="btn btn-danger" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal">Удалить</button>
+                </div>
+            </div>
+            <a class="category-card category-add d-flex align-items-center justify-content-center" href="expense-create.html" aria-label="Добавить категорию">
+                <span aria-hidden="true">+</span>
+            </a>
+        </div>
+    </main>
+</div>
+<div class="modal fade confirm-modal" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+            <div class="modal-body">
+                <h2 id="deleteModalLabel">Вы действительно хотите удалить категорию?</h2>
+                <div class="d-flex justify-content-center modal-buttons">
+                    <button class="btn btn-success" type="button" data-bs-dismiss="modal">Да, удалить</button>
+                    <button class="btn btn-danger" type="button" data-bs-dismiss="modal">Не удалять</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

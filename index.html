@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <a class="sidebar-logo d-flex align-items-center" href="index.html">
+            <img src="images/logo.svg" alt="Lumincoin Finance" width="102" height="34">
+        </a>
+
+        <nav class="sidebar-nav nav flex-column" aria-label="Основное меню">
+            <a class="nav-link active" href="index.html" aria-current="page">
+                <img src="images/home.svg" alt="" width="16" height="16">
+                Главная
+            </a>
+            <a class="nav-link" href="operations.html">
+                <img src="images/operations.svg" alt="" width="16" height="16">
+                Доходы &amp; Расходы
+            </a>
+            <button class="nav-link category-toggle collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#category-menu"
+                    aria-expanded="false" aria-controls="category-menu">
+                Категории
+                <img src="images/chevron.svg" alt="" width="8" height="14">
+            </button>
+            <div class="collapse" id="category-menu">
+                <a class="nav-link category-link" href="income.html">Доходы</a>
+                <a class="nav-link category-link" href="expense.html">Расходы</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom mt-auto">
+            <div class="balance d-flex align-items-center">
+                <span>Баланс:</span>
+                <span class="text-primary">500$</span>
+            </div>
+            <div class="dropup profile">
+                <button class="profile-button d-flex align-items-center" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="images/profile.svg" alt="" width="36" height="36">
+                    <span>Roman Chernov</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="login.html">Выйти</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content flex-grow-1">
+        <h1 class="page-title">Главная</h1>
+
+        <div class="period-filter d-flex align-items-center" aria-label="Период операций">
+            <button class="btn btn-secondary" type="button" aria-pressed="true">Сегодня</button>
+            <button class="btn btn-outline-secondary" type="button">Неделя</button>
+            <button class="btn btn-outline-secondary" type="button">Месяц</button>
+            <button class="btn btn-outline-secondary" type="button">Год</button>
+            <button class="btn btn-outline-secondary" type="button">Все</button>
+            <button class="btn btn-outline-secondary" type="button">Интервал</button>
+            <div class="date-range d-flex align-items-center">
+                <span>с</span>
+                <button class="date-placeholder" type="button" disabled aria-label="Дата начала">Дата</button>
+                <span>по</span>
+                <button class="date-placeholder" type="button" disabled aria-label="Дата окончания">Дата</button>
+            </div>
+        </div>
+
+        <div class="charts d-flex">
+            <section class="chart flex-fill" aria-labelledby="income-title">
+                <h2 class="chart-title" id="income-title">Доходы</h2>
+                <ul class="chart-legend list-unstyled d-flex justify-content-center">
+                    <li><span class="legend-color bg-red"></span>Red</li>
+                    <li><span class="legend-color bg-orange"></span>Orange</li>
+                    <li><span class="legend-color bg-yellow"></span>Yellow</li>
+                    <li><span class="legend-color bg-green"></span>Green</li>
+                    <li><span class="legend-color bg-blue"></span>Blue</li>
+                </ul>
+                <img class="pie-chart" src="images/income-chart.svg" alt="Пример круговой диаграммы доходов">
+            </section>
+            <section class="chart flex-fill" aria-labelledby="expense-title">
+                <h2 class="chart-title" id="expense-title">Расходы</h2>
+                <ul class="chart-legend list-unstyled d-flex justify-content-center">
+                    <li><span class="legend-color bg-red"></span>Red</li>
+                    <li><span class="legend-color bg-orange"></span>Orange</li>
+                    <li><span class="legend-color bg-yellow"></span>Yellow</li>
+                    <li><span class="legend-color bg-green"></span>Green</li>
+                    <li><span class="legend-color bg-blue"></span>Blue</li>
+                </ul>
+                <img class="pie-chart" src="images/expense-chart.svg" alt="Пример круговой диаграммы расходов">
+            </section>
+        </div>
+    </main>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

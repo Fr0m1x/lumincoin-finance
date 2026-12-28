@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Создание дохода/расхода — Lumincoin Finance</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <a class="sidebar-logo d-flex align-items-center" href="index.html">
+            <img src="images/logo.svg" alt="Lumincoin Finance" width="102" height="34">
+        </a>
+
+        <nav class="sidebar-nav nav flex-column" aria-label="Основное меню">
+            <a class="nav-link" href="index.html">
+                <img src="images/home.svg" alt="" width="16" height="16">
+                Главная
+            </a>
+            <a class="nav-link" href="operations.html">
+                <img src="images/operations.svg" alt="" width="16" height="16">
+                Доходы &amp; Расходы
+            </a>
+            <button class="nav-link category-toggle" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#category-menu"
+                    aria-expanded="true" aria-controls="category-menu">
+                Категории
+                <img src="images/chevron.svg" alt="" width="8" height="14">
+            </button>
+            <div class="collapse show" id="category-menu">
+                <a class="nav-link category-link" href="income.html">Доходы</a>
+                <a class="nav-link category-link active" href="expense.html" aria-current="page">Расходы</a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom mt-auto">
+            <div class="balance d-flex align-items-center">
+                <span>Баланс:</span>
+                <span class="text-primary">500$</span>
+            </div>
+            <div class="dropup profile">
+                <button class="profile-button d-flex align-items-center" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="images/profile.svg" alt="" width="36" height="36">
+                    <span>Roman Chernov</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="login.html">Выйти</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content content-page flex-grow-1">
+        <h1 class="page-title">Создание дохода/расхода</h1>
+        <form class="data-form operation-form" novalidate>
+            <select class="form-select" name="type" aria-label="Тип" required aria-describedby="type-error">
+                <option>Доход</option>
+                <option selected>Расход</option>
+            </select>
+            <div class="invalid-feedback" id="type-error">Выберите тип операции.</div>
+            <select class="form-select" name="category" aria-label="Категория" required aria-describedby="category-error">
+                <option value="" disabled selected>Категория...</option>
+                <option>Еда</option>
+                <option>Жильё</option>
+                <option>Здоровье</option>
+                <option>Кафе</option>
+                <option>Авто</option>
+                <option>Одежда</option>
+                <option>Развлечения</option>
+                <option>Счета</option>
+                <option>Спорт</option>
+            </select>
+            <div class="invalid-feedback" id="category-error">Выберите категорию.</div>
+            <input class="form-control" type="number" name="amount" min="0.01" step="0.01" placeholder="Сумма в $..." aria-label="Сумма" required aria-describedby="amount-error">
+            <div class="invalid-feedback" id="amount-error">Введите сумму больше нуля.</div>
+            <div class="date-field">
+                <input class="form-control" type="date" name="date" aria-label="Дата" required aria-describedby="date-error">
+                <span class="date-hint">Дата...</span>
+                <div class="invalid-feedback" id="date-error">Выберите дату.</div>
+            </div>
+            <textarea class="form-control" name="comment" rows="1" placeholder="Комментарий..." aria-label="Комментарий" required aria-describedby="comment-error"></textarea>
+            <div class="invalid-feedback" id="comment-error">Введите комментарий.</div>
+            <div class="d-flex form-actions">
+                <button class="btn btn-success" type="submit">Создать</button>
+                <a class="btn btn-danger" href="operations.html">Отмена</a>
+            </div>
+        </form>
+    </main>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>
